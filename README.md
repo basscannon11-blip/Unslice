@@ -69,3 +69,7 @@ disconnect from the internet, it still works. Your models stay yours.
 
 MIT — use it, fork it, sell prints made with it, build on it. Keep the
 copyright notice. See [LICENSE](LICENSE).
+
+## How this was built
+
+Yes, I coded this with AI. I figured the rest out on my own beforehand — the problem, the approach, the accuracy testing, and whether it actually worked. The AI wrote code; I directed it, tested it against real slicer output, and verified the numbers above. Chain of custody matters: I can explain every step of how this tool works, end to end.
